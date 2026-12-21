@@ -63,7 +63,7 @@ The package checks the application database before startup. On first setup it ru
 
 ## Actions
 
-**Set Admin Password** generates a random 32-character password while the service is stopped. It creates `admin` on a fresh install and returns the username and a masked, copyable password. Save the result immediately. The package keeps no plaintext copy.
+**Set Admin Password** generates a random 32-character password while the service is stopped. It creates `admin` on a fresh install and returns the username and a masked, copyable password. Save the result immediately. The package keeps no plaintext copy. StartOS development builds can log the action result, so use those builds only for testing.
 
 Once configured, the same action appears as **Reset Admin Password**. It asks for confirmation before replacing the password, keeps the actual username and signs out current sessions. It replaces the local bcrypt hash and deletes that account’s sessions in one transaction. The action requires exactly one local user and leaves API keys and SSO records untouched.
 
