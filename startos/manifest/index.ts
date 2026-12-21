@@ -5,7 +5,7 @@ export const manifest = setupManifest({
   id: 'profilarr',
   title: 'Profilarr',
   license: 'AGPL-3.0',
-  packageRepo: 'https://github.com/BeeJoe/profilarr-startos',
+  packageRepo: 'https://github.com/Start9-Community/profilarr-startos',
   upstreamRepo: 'https://github.com/Dictionarry-Hub/profilarr',
   marketingUrl: 'https://dictionarry.dev',
   donationUrl: 'https://github.com/sponsors/Dictionarry-Hub',

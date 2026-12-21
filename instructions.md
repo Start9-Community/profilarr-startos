@@ -1,5 +1,12 @@
 # Profilarr
 
+## Documentation
+
+- [Profilarr guide](https://github.com/Dictionarry-Hub/profilarr/blob/develop/README.md) — configuration databases, testing and sync
+- [Authentication](https://github.com/Dictionarry-Hub/profilarr/blob/develop/docs/backend/security.md) — accounts, API keys and browser security
+
+## Getting set up
+
 If you want to hide your server’s address from GitHub, route outbound traffic through a tunnel before running **Set Admin Password**. It contacts GitHub for the Dictionarry database and announcements.
 
 1. In StartOS, run **Set Admin Password**. Save the username `admin` and the generated password in your password manager. Run **Set Primary URL** and choose the HTTPS address you will use in your browser. Start Profilarr and sign in through **Web Interface** at that address.
@@ -19,8 +26,3 @@ If you already have an account, keep using your existing login. To replace a for
 ## Limitations
 
 Use the same scheme, hostname and port you selected in **Set Primary URL**. If sign-in or saving a form fails with an origin mismatch, check the address in the browser. Run the action again to switch addresses, then reopen Profilarr after it restarts.
-
-## Documentation
-
-- [Profilarr guide](https://github.com/Dictionarry-Hub/profilarr/blob/develop/README.md) — configuration databases, testing and sync
-- [Authentication](https://github.com/Dictionarry-Hub/profilarr/blob/develop/docs/backend/security.md) — accounts, API keys and browser security
